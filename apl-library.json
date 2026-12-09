@@ -1,20 +1,20 @@
 {
-  "name": "meshoptimizer",
-  "package": "meshoptimizer",
-  "version": "1.0.0",
-  "title": "مكتبة meshoptimizer — مكتبة meshoptimizer للغة APL للغة APL",
-  "description": "مكتبة meshoptimizer للغة APL. كلمات عربية للغة APL تلف حزمة meshoptimizer.",
-  "entry": "meshoptimizer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "meshoptimizer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "meshoptimizer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-meshoptimizer"
+ "name": "meshoptimizer",
+ "package": "meshoptimizer",
+ "version": "1.0.0",
+ "title": "مكتبة meshoptimizer للغة APL",
+ "description": "مكتبة meshoptimizer للغة APL. كلمات عربية للغة APL تلف حزمة meshoptimizer.",
+ "entry": "meshoptimizer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "meshoptimizer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "meshoptimizer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-meshoptimizer"
 }
