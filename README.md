@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة meshoptimizer للغة APL
 
 مكتبة meshoptimizer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `meshoptimizer`.
